@@ -24,6 +24,549 @@
       },
       "directory": "skills/partial-trace-step-value-labeling/2026.12.04.1",
       "status": "active"
+    },
+    {
+      "id": "answer-hinted-rationale-recovery",
+      "name": "answer-hinted-rationale-recovery",
+      "version": "2026.12.04.1",
+      "description": "Recover a task-local rationale example only after an unaided training attempt fails a trusted answer check and the gold-hint retry can be recorded separately.",
+      "classification": {
+        "level": "L1",
+        "domains": [
+          "posttraining"
+        ],
+        "subtype": "technique",
+        "tags": [
+          "rationale-recovery",
+          "gold-hint",
+          "supervised-examples"
+        ],
+        "papers": [
+          "STaR",
+          "arXiv:2203.14465"
+        ]
+      },
+      "directory": "skills/answer-hinted-rationale-recovery/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "verified-rollout-curation",
+      "name": "verified-rollout-curation",
+      "version": "2026.12.04.1",
+      "description": "Curate task-local outputs sampled from one unchanged policy using an existing per-output verifier and a declared deduplication rule.",
+      "classification": {
+        "level": "L1",
+        "domains": [
+          "posttraining"
+        ],
+        "subtype": "technique",
+        "tags": [
+          "rollout-curation",
+          "verifier",
+          "deduplication"
+        ],
+        "papers": [
+          "ReST^EM",
+          "arXiv:2312.06585v4"
+        ]
+      },
+      "directory": "skills/verified-rollout-curation/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "rubric-calibrated-preference-pairs",
+      "name": "rubric-calibrated-preference-pairs",
+      "version": "2026.12.04.1",
+      "description": "Select same-prompt preference pairs from responses generated and scored by one checkpoint under a rubric with independent calibration evidence.",
+      "classification": {
+        "level": "L1",
+        "domains": [
+          "posttraining"
+        ],
+        "subtype": "technique",
+        "tags": [
+          "preference-pairs",
+          "rubric-calibration",
+          "self-reward"
+        ],
+        "papers": [
+          "Self-Rewarding Language Models",
+          "arXiv:2401.10020v3"
+        ]
+      },
+      "directory": "skills/rubric-calibrated-preference-pairs/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "corpus-grounded-task-authoring",
+      "name": "corpus-grounded-task-authoring",
+      "version": "2026.12.04.1",
+      "description": "Author self-contained SPICE training tasks and source-grounded verifiers with separate Challenger and Reasoner data views; use for task construction, leaving blind difficulty screening and model training to the SPICE workflow.",
+      "classification": {
+        "level": "L1",
+        "domains": [
+          "posttraining"
+        ],
+        "subtype": "technique",
+        "tags": [
+          "corpus-grounding",
+          "task-authoring",
+          "data-view-isolation"
+        ],
+        "papers": [
+          "SPICE",
+          "arXiv:2510.24684v1"
+        ]
+      },
+      "directory": "skills/corpus-grounded-task-authoring/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "profile-hotspot-triage",
+      "name": "profile-hotspot-triage",
+      "version": "2026.12.04.1",
+      "description": "Turn profiler evidence into prioritized, independently actionable optimization targets. Use when a representative workload profile exists; this skill diagnoses targets and leaves implementation to a separately scoped edit.",
+      "classification": {
+        "level": "L1",
+        "domains": [
+          "performance optimization"
+        ],
+        "subtype": "diagnosis",
+        "tags": [
+          "profiler",
+          "hotspot triage",
+          "independent edits"
+        ],
+        "papers": [
+          "SysLLMatic arXiv:2506.01249v3"
+        ]
+      },
+      "directory": "skills/profile-hotspot-triage/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "candidate-novelty-screening",
+      "name": "candidate-novelty-screening",
+      "version": "2026.12.04.1",
+      "description": "Apply an experiment-supplied novelty rule to one candidate and its comparison set, returning a reasoned accept or reject decision without running a search loop.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research search"
+        ],
+        "tags": [
+          "novelty",
+          "candidate screening",
+          "duplicate rejection"
+        ],
+        "papers": [
+          "ShinkaEvolve arXiv:2509.19349v1"
+        ]
+      },
+      "directory": "skills/candidate-novelty-screening/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "verified-candidate-archive-admission",
+      "name": "verified-candidate-archive-admission",
+      "version": "2026.12.04.1",
+      "description": "Admit an already correctness-verified candidate to its experiment-local searchable archive while preserving slower valid stepping stones.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "candidate archives"
+        ],
+        "tags": [
+          "correctness evidence",
+          "lineage",
+          "stepping stones"
+        ],
+        "papers": [
+          "CompoundingKernel arXiv:2611.19230v2"
+        ]
+      },
+      "directory": "skills/verified-candidate-archive-admission/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "evidence-backed-skill-distillation",
+      "name": "evidence-backed-skill-distillation",
+      "version": "2026.12.04.1",
+      "description": "Draft one scoped candidate rule from an experiment trajectory, preserving its evidence and limits without evaluating, accepting, or publishing the rule.",
+      "classification": {
+        "level": "L3",
+        "domains": [
+          "research memory"
+        ],
+        "tags": [
+          "trajectory evidence",
+          "scoped rule",
+          "boundaries"
+        ],
+        "papers": [
+          "daVinci-kernel arXiv:2606.16497"
+        ]
+      },
+      "directory": "skills/evidence-backed-skill-distillation/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "answer-example-instruction-proposal",
+      "name": "answer-example-instruction-proposal",
+      "version": "2026.12.04.1",
+      "description": "Generate a single batch of instruction candidates from user-approved input/output demonstrations. Use for example-based instruction drafting; this skill does not score or select candidates.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research; instruction induction"
+        ],
+        "tags": [
+          "APE; demonstrations; candidate generation"
+        ],
+        "papers": [
+          "Zhou et al. (2022)",
+          "Large Language Models are Human-Level Prompt Engineers",
+          "arXiv:2211.01910"
+        ]
+      },
+      "directory": "skills/answer-example-instruction-proposal/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "scored-instruction-proposal",
+      "name": "scored-instruction-proposal",
+      "version": "2026.12.04.1",
+      "description": "Read a frozen history of instructions and their scores to propose the next instruction candidates. Use when proposal generation is requested; this skill does not execute, score, select, or publish candidates.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research; instruction optimization"
+        ],
+        "tags": [
+          "OPRO; frozen history; candidate generation"
+        ],
+        "papers": [
+          "Yang et al. (2023)",
+          "Large Language Models as Optimizers",
+          "arXiv:2309.03409"
+        ]
+      },
+      "directory": "skills/scored-instruction-proposal/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "workflow-memory-induction",
+      "name": "workflow-memory-induction",
+      "version": "2026.12.04.1",
+      "description": "Abstract a reusable workflow from an explicitly verified successful trajectory. Use for offline workflow proposals from trace evidence; this skill does not evaluate success or update memory.",
+      "classification": {
+        "level": "L3",
+        "domains": [
+          "research; workflow memory"
+        ],
+        "tags": [
+          "AWM; successful trajectory; workflow abstraction"
+        ],
+        "papers": [
+          "Wang et al. (2024)",
+          "Agent Workflow Memory",
+          "arXiv:2409.07429"
+        ]
+      },
+      "directory": "skills/workflow-memory-induction/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "playbook-gap-review",
+      "name": "playbook-gap-review",
+      "version": "2026.12.04.1",
+      "description": "Review one authorized failure against the accepted playbook and propose narrowly scoped missing advice with trace evidence. Use for proposal-only gap review; this skill does not edit the playbook or evaluation process.",
+      "classification": {
+        "level": "L3",
+        "domains": [
+          "research; playbook maintenance"
+        ],
+        "tags": [
+          "ACE; failure evidence; advice proposal"
+        ],
+        "papers": [
+          "Zhang et al. (2025)",
+          "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+          "arXiv:2510.04618"
+        ]
+      },
+      "directory": "skills/playbook-gap-review/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "falsifiable-hypothesis-design",
+      "name": "falsifiable-hypothesis-design",
+      "version": "2026.12.04.1",
+      "description": "Turn repeated system observations into falsifiable mechanism hypotheses and a minimal discriminating experiment. Use when the cause of a measured behavior is uncertain and experiment design is requested.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research",
+          "systems"
+        ],
+        "tags": [
+          "hypothesis",
+          "controlled experiment",
+          "causal diagnosis"
+        ],
+        "papers": [
+          "Hamadanian et al. (2025)",
+          "Glia: A Human-Inspired AI for Automated Systems Design and Optimization",
+          "arXiv:2510.27176"
+        ]
+      },
+      "directory": "skills/falsifiable-hypothesis-design/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "search-tree-parent-selection",
+      "name": "search-tree-parent-selection",
+      "version": "2026.12.04.1",
+      "description": "Select the next parent and branch from an existing measured kernel search tree using the experiment's declared policy. Use when a completed attempt ledger needs one next parent choice.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research",
+          "gpu-kernel"
+        ],
+        "tags": [
+          "search tree",
+          "parent selection",
+          "exploration"
+        ],
+        "papers": [
+          "Dong et al. (2025)",
+          "STARK: Strategic Team of Agents for Refining Kernels",
+          "arXiv:2510.16996"
+        ]
+      },
+      "directory": "skills/search-tree-parent-selection/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "quality-diversity-archive-selection",
+      "name": "quality-diversity-archive-selection",
+      "version": "2026.12.04.1",
+      "description": "Update an experiment's binned or island candidate pool from already evaluated candidates using its declared descriptors and retention rules. Use when archive diversity and parent-pool coverage need an auditable update.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research"
+        ],
+        "tags": [
+          "archive selection",
+          "MAP-Elites",
+          "islands",
+          "quality diversity"
+        ],
+        "papers": [
+          "Novikov et al. (2025)",
+          "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+          "arXiv:2506.13131"
+        ]
+      },
+      "directory": "skills/quality-diversity-archive-selection/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "instance-pareto-candidate-selection",
+      "name": "instance-pareto-candidate-selection",
+      "version": "2026.12.04.1",
+      "description": "Choose a prompt candidate to evolve from a fixed per-instance score matrix using GEPA's best-per-instance frontier and frequency-weighted sampling. Use when comparable candidate scores are complete for a reserved selection set.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research"
+        ],
+        "tags": [
+          "prompt optimization",
+          "instance-wise leaders",
+          "Pareto",
+          "frequency sampling"
+        ],
+        "papers": [
+          "Agrawal et al. (2025)",
+          "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+          "arXiv:2507.19457"
+        ]
+      },
+      "directory": "skills/instance-pareto-candidate-selection/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "verified-optimization-graph-construction",
+      "name": "verified-optimization-graph-construction",
+      "version": "2026.12.04.1",
+      "description": "Build an evidence-linked method-transition graph from authorized, stepwise optimization trajectories whose code and evaluation records can be checked. Use for offline construction of reusable transition memory.",
+      "classification": {
+        "level": "L3",
+        "domains": [
+          "research",
+          "gpu-kernel"
+        ],
+        "tags": [
+          "verified trajectories",
+          "method graph",
+          "transition examples"
+        ],
+        "papers": [
+          "Gong et al. (2025)",
+          "From Large to Small: Transferring CUDA Optimization Expertise via Reasoning Graph",
+          "arXiv:2510.19873"
+        ]
+      },
+      "directory": "skills/verified-optimization-graph-construction/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "attempt-history-folding",
+      "name": "attempt-history-folding",
+      "version": "2026.12.04.1",
+      "description": "Preserve long-horizon research history as individually addressable attempt digests with direct links to full records. Use when later attempts need compact access to prior successes and failures under a limited context budget.",
+      "classification": {
+        "level": "L3",
+        "domains": [
+          "research"
+        ],
+        "tags": [
+          "context folding",
+          "per-attempt digest",
+          "evidence retrieval"
+        ],
+        "papers": [
+          "Tam et al. (2026)",
+          "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
+          "arXiv:2611.28244v1"
+        ]
+      },
+      "directory": "skills/attempt-history-folding/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "openskill-independent-verifier",
+      "name": "openskill-independent-verifier",
+      "version": "2026.12.04.1",
+      "description": "Build and run an independently grounded virtual verifier from public development evidence; use for practice feedback on a candidate artifact when target answers and scores are unavailable.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research"
+        ],
+        "tags": [
+          "virtual verification",
+          "source anchors",
+          "deterministic checks",
+          "leakage control"
+        ],
+        "papers": [
+          "OpenSkill: Open-World Self-Evolution for LLM Agents",
+          "arXiv:2606.06741v1"
+        ]
+      },
+      "directory": "skills/openskill-independent-verifier/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "skilladam-evolving-issue-ledger",
+      "name": "skilladam-evolving-issue-ledger",
+      "version": "2026.12.04.1",
+      "description": "Maintain a persistent, evidence-linked ledger of recurring Skill failures and attempted fixes across authorized optimization iterations; use to guide later proposals without editing the Skill.",
+      "classification": {
+        "level": "L3",
+        "domains": [
+          "research"
+        ],
+        "tags": [
+          "optimization memory",
+          "issue history",
+          "failed edits",
+          "recurring regression"
+        ],
+        "papers": [
+          "SkillAdam: Stable and Efficient Skill Evolution for Agents",
+          "arXiv:2609.08944v1"
+        ]
+      },
+      "directory": "skills/skilladam-evolving-issue-ledger/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "skilladam-volatility-adaptive-edit-budget",
+      "name": "skilladam-volatility-adaptive-edit-budget",
+      "version": "2026.12.04.1",
+      "description": "Convert paired case-level score changes and the prior volatility state into the next bounded Skill-edit budget; use when an optimizer supplies the update parameters and comparable feedback.",
+      "classification": {
+        "level": "L2",
+        "domains": [
+          "research"
+        ],
+        "tags": [
+          "edit budget",
+          "volatility",
+          "paired scores",
+          "edit magnitude"
+        ],
+        "papers": [
+          "SkillAdam: Stable and Efficient Skill Evolution for Agents",
+          "arXiv:2609.08944v1"
+        ]
+      },
+      "directory": "skills/skilladam-volatility-adaptive-edit-budget/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "skillopt-epoch-guidance-consolidation",
+      "name": "skillopt-epoch-guidance-consolidation",
+      "version": "2026.12.04.1",
+      "description": "Consolidate durable Skill guidance from paired evidence at adjacent epoch boundaries and apply the owner's fixed selection gate; use for the slow-update stage of Skill optimization.",
+      "classification": {
+        "level": "L3",
+        "domains": [
+          "research"
+        ],
+        "tags": [
+          "optimizer memory",
+          "slow update",
+          "epoch comparison",
+          "protected guidance"
+        ],
+        "papers": [
+          "SkillOpt: Executive Strategy for Self-Evolving Agent Skills",
+          "arXiv:2605.23904v2"
+        ]
+      },
+      "directory": "skills/skillopt-epoch-guidance-consolidation/2026.12.04.1",
+      "status": "active"
+    },
+    {
+      "id": "trace-trajectory-contrastive-bank-evolution",
+      "name": "trace-trajectory-contrastive-bank-evolution",
+      "version": "2026.12.04.1",
+      "description": "Propose evidence-linked Skill Bank revisions from complete Actor batches by grouping traces under the skills actually selected and contrasting supported outcomes; use for cross-round bank curation.",
+      "classification": {
+        "level": "L3",
+        "domains": [
+          "research"
+        ],
+        "tags": [
+          "Skill Bank evolution",
+          "selected-skill evidence",
+          "success-failure contrast",
+          "bank proposals"
+        ],
+        "papers": [
+          "TRACE: A Self-Evolving Skill Bank for Consistent",
+          "Limit-Aware LLM Agents",
+          "arXiv:2608.22793v2"
+        ]
+      },
+      "directory": "skills/trace-trajectory-contrastive-bank-evolution/2026.12.04.1",
+      "status": "active"
     }
   ]
 }
