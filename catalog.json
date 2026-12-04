@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "partial-trace-step-value-labeling",
+      "name": "partial-trace-step-value-labeling",
+      "version": "2026.12.04.1",
+      "description": "Label partial states in a validated ReST-MCTS* search tree with the run's reachability and distance rule; use when preparing process-reward labels, leaving search and model training to the method owner.",
+      "classification": {
+        "level": "L1",
+        "domains": [
+          "posttraining"
+        ],
+        "subtype": "technique",
+        "tags": [
+          "process-reward",
+          "search-trees",
+          "step-value-labels"
+        ],
+        "papers": [
+          "ReST-MCTS*",
+          "arXiv:2406.03816v3"
+        ]
+      },
+      "directory": "skills/partial-trace-step-value-labeling/2026.12.04.1",
+      "status": "active"
+    }
+  ]
+}
